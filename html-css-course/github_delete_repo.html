@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Github delete repo</title>
+        <script src="./app.js" defer></script>
+        <style>
+            body{
+                font-family: sans-serif;
+            }
+            dialog{
+                border: 1px solid grey;
+                border-radius: 10px;
+            }
+            .b,#deleteButton{
+                color: #CF222E;
+                height: 30px;
+                background-color: #F6F8FA;
+                border: 1px solid #D0D7DE;
+                border-radius: 5px;
+                font-weight: bold;
+            }
+            #deleteButton:hover{
+                background-color: #CF222E;
+                color: #F6F8FA;
+                cursor: pointer;
+            }
+            #deleteButton:active{
+                background-color: #82071E;
+            }
+            dialog{
+                width: 400px;
+            }
+            dialog>header{
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+            }
+            dialog>header>h2{
+                font-size: 15px;
+            }
+            header>form>button.b{
+                width: 30px;
+                color: black;
+                font-weight: lighter;
+                border: none;
+            }
+            .b:hover{
+                font-weight: bold;
+                cursor: pointer;
+            }
+            .here{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 5px;
+            }
+            .here>img{
+                width: 40px;
+                height: 40px;
+            }
+            .here{
+                font-size: 12px;
+            }
+            .links{
+                display: flex;
+                flex-direction: row;
+                gap: 40px;
+            }
+            #subButton{
+                width: 100%;
+                height: 30px;
+                border: 1px solid #D0D7DE;
+                border-radius: 5px;
+                font-size: 15px;
+            }
+            #subButton:hover{
+                background-color: #E8E8E8;
+            }
+            #subButton:active{
+                background-color:#D0D0D0;
+            }
+            
+        </style>
+        
+    </head>
+    <body>
+        <button id="deleteButton">Delete Repository : Random-Repository</button>
+        <p>
+            returnValue of dialog box : <span>???</span>
+        </p>
+        
+        <dialog>
+            <header>
+                <h2>Delete username/Random-Repository</h2>
+                <form method="dialog">
+                    <button class="b" value="action-abort">X</button>
+                </form>
+            </header>
+            
+            <hr>
+            <div class="here">
+                <img src="res/repo.svg" height="20" width="40">
+                <h2>Username/Random-Repository</h2>
+                <div class="links">
+                    <span>☆ stars</span>
+                    <span>𓁹 watchers</span>
+                </div>
+            </div>
+            <hr>
+            <form method="dialog">
+                <button id="subButton" value="action-delete">I want to delete this repository</button>
+            </form>
+        </dialog>
+    </body>
+</html>
